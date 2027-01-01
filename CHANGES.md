@@ -4,7 +4,7 @@ What was changed in the nine versions that come from [thiagobodruk/bible](https:
 [before => after] with a word of context. Nearly all are misprints, and margin notes that had got into the verses; they were
 put right from other copies of the same edition. Labels and headings were taken out of the verses too.
 
-Six versions come from [eBible.org](https://ebible.org) and are unchanged. The others from there are at the end.
+WEB comes from [eBible.org](https://ebible.org) and is unchanged. The others from there are at the end.
 
 ## ASV
 
@@ -1829,3 +1829,39 @@ Stray signs (`*`, `#`, `-`) were removed. 1 verse: Psalms 31:17.
 ### Left as they are in the source
 
 Some words are missing at the start of VBL Judges 17:2 and Ezekiel 43:14. In TGLULB Numbers 1:41 the source had lost “41” from “41, 500”; it was put back.
+
+## AKNA, ASNA, EWE, HAUSA and YORUBA, made again
+
+They are now made from the USFM files on eBible.org. The one-verse-per-line files used before had cut some verses short.
+No word of a verse was changed. Psalm titles are now in the `title` field, and the speakers' names in the Song of Solomon are left out.
+
+### AKNA
+
+- Complete again: 2 Chronicles 6:41, 2 Chronicles 6:42, Psalms 72:19, Daniel 4:3, Daniel 4:34, Daniel 4:35, Daniel 6:26, Daniel 6:27, Joel 3:21, Revelation 1:7, Revelation 4:8, Revelation 5:13
+- Psalm titles: 116, 56 of them partly printed at the end of the psalm before
+- Speakers' names left out: Song of Solomon 1:4, Song of Solomon 5:1, Song of Solomon 6:13, Song of Solomon 7:9, Song of Solomon 8:5
+- Revelation 7:5-8: “(12,000)” without the square brackets that the other file had around it
+
+### ASNA
+
+- Complete again: 2 Chronicles 6:41, 2 Chronicles 6:42, Psalms 72:19, Daniel 4:3, Daniel 4:34, Daniel 4:35, Daniel 6:26, Daniel 6:27, Joel 3:21, Revelation 1:7, Revelation 4:8, Revelation 5:13
+- Psalm titles: 116, 55 of them partly printed at the end of the psalm before
+- Speakers' names left out: Song of Solomon 1:4, Song of Solomon 5:1, Song of Solomon 6:13, Song of Solomon 7:9, Song of Solomon 8:5
+- Revelation 7:5-8: “(12,000)” without the square brackets that the other file had around it
+
+### EWE
+
+- Complete again: 2 Chronicles 6:41, 2 Chronicles 6:42, Psalms 41:13, Psalms 72:19, Psalms 89:52, Daniel 4:3, Daniel 4:34, Daniel 4:35, Daniel 6:26, Daniel 6:27, Joel 3:21, Revelation 1:7, Revelation 4:8, Revelation 5:13
+- Psalm titles: 116
+
+### HAUSA
+
+- Complete again: 2 Chronicles 6:41, 2 Chronicles 6:42, Psalms 41:13, Psalms 72:19, Psalms 89:52, Daniel 4:3, Daniel 4:34, Daniel 4:35, Daniel 6:26, Daniel 6:27, Joel 3:21, Revelation 1:7, Revelation 4:8, Revelation 5:13
+- Psalm titles: 116
+- Speakers' names left out: Song of Solomon 1:4, Song of Solomon 5:1, Song of Solomon 6:13, Song of Solomon 7:9, Song of Solomon 8:5
+
+### YORUBA
+
+- Complete again: 2 Chronicles 6:41, 2 Chronicles 6:42, Psalms 41:13, Psalms 72:19, Psalms 89:52, Daniel 4:3, Daniel 4:34, Daniel 4:35, Daniel 6:26, Daniel 6:27, Joel 3:21, Revelation 1:7, Revelation 4:8, Revelation 5:13
+- Psalm titles: 115
+- Speakers' names left out: Song of Solomon 1:4, Song of Solomon 5:1, Song of Solomon 6:13, Song of Solomon 7:9, Song of Solomon 8:5
