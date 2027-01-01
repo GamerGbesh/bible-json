@@ -127,7 +127,10 @@ changed here:
 - psalm titles moved out of the verses, and labels, headings and margin notes removed
 - misprints put right from other copies of the same edition; they are listed in [CHANGES.md](CHANGES.md), except for the smallest
 
-**Six versions are from [eBible.org](https://ebible.org)**, and not a letter of them is changed: WEB, AKNA, ASNA, EWE, HAUSA and YORUBA.
+**WEB is from [eBible.org](https://ebible.org)**, and not a letter of it is changed.
+
+**AKNA, ASNA, EWE, HAUSA and YORUBA are from eBible.org too**, made from its USFM files. Until 1 January 2027 they came from its
+one-verse-per-line files, in which some verses are cut short. What is different is in [CHANGES.md](CHANGES.md).
 
 **83 more versions are from [eBible.org](https://ebible.org)**, made from its USFM files:
 
