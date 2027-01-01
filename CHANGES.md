@@ -4,7 +4,7 @@ What was changed in the nine versions that come from [thiagobodruk/bible](https:
 [before => after] with a word of context. Nearly all are misprints, and margin notes that had got into the verses; they were
 put right from other copies of the same edition. Labels and headings were taken out of the verses too.
 
-The other six versions come from [eBible.org](https://ebible.org) and are unchanged.
+Six versions come from [eBible.org](https://ebible.org) and are unchanged. The others from there are at the end.
 
 ## ASV
 
@@ -1713,3 +1713,119 @@ The other six versions come from [eBible.org](https://ebible.org) and are unchan
 - **Ezekiel 4:1** [a back and => a brick and]
 - **2 Timothy 3:8** [as James and => as Jannes and]
 - **Revelation 12:1** [a A woman => a woman]
+
+## More versions from eBible.org
+
+Only what is listed here was changed in them. A verse that was only “-” in the source is blank here, with a `note`.
+
+### KJVCPB
+
+The Hebrew letters before the verses of acrostic poems were removed. 316 verses.
+
+### LSV
+
+The marks between lines of poetry (`||`) were removed. 8037 verses.
+
+### LINGALA
+
+1962 verses have the English number; the edition's own is in `source_reference`. The words are unchanged.
+
+### YALUNKA
+
+1962 verses have the English number; the edition's own is in `source_reference`. The words are unchanged.
+
+### LSG
+
+1401 verses have the English number; the edition's own is in `source_reference`. The words are unchanged.
+
+### RV1909
+
+157 verses have the English number; the edition's own is in `source_reference`. The words are unchanged.
+
+### PDDPT
+
+1 verses have the English number; the edition's own is in `source_reference`.
+
+The empty [[ ]] that stand for verses this edition leaves out were removed. 45 verses.
+
+### BES
+
+“***” in a verse without text was removed. 1 verse: 1 Samuel 13:1.
+
+### LUT1912
+
+The other numbering, printed inside the verses like [32:1], was removed. 357 verses.
+
+### ELB1905
+
+The other numbering, printed inside the verses like (05:20), was removed. 260 verses.
+
+### HS1917
+
+The other numbering, printed inside the verses like (5:24), was removed. 1374 verses.
+
+### BKR
+
+1248 verses have the English number; the edition's own is in `source_reference`.
+
+Stray signs (`*`, `#`, `-`) were removed. 3 verses: John 17:12, Romans 16:21, 1 Corinthians 1:30.
+
+### SYNODAL
+
+2666 verses have the English number; the edition's own is in `source_reference`. The words are unchanged.
+
+### NSPCYR
+
+140 verses have the English number; the edition's own is in `source_reference`. The words are unchanged.
+
+### NSPLAT
+
+140 verses have the English number; the edition's own is in `source_reference`. The words are unchanged.
+
+### HEBMOD
+
+Brackets and other numbering around the last words of a chapter were removed. 5 verses: Romans 7:25, Philippians 3:21, 2 Thessalonians 3:18, 1 Timothy 6:21, 3 John 1:14.
+
+### IRVHIN
+
+Cross-references printed inside the verses were removed. 15 verses: 1 Samuel 8:5, 1 Samuel 10:24, 1 Kings 19:20, 1 Kings 20:10, 1 Chronicles 24:10, Ezekiel 33:27, Ezekiel 43:2, Ezekiel 43:16, Habakkuk 3:17, John 1:23, 1 Corinthians 6:16, 2 Corinthians 8:15, 1 Peter 2:6, 1 John 3:5, Revelation 12:6.
+
+### IRVBEN
+
+A cross-reference printed inside a verse was removed. 1 verse: Exodus 37:28.
+
+### CUVT
+
+Stray signs (`*`, `#`, `-`) were removed. 2 verses: Esther 2:20, Esther 7:2.
+
+### VI1923
+
+The other numbering, printed inside the verses like (022:49), was removed. 4 verses: 1 Kings 22:48, 1 Kings 22:50, 1 Kings 22:52, 1 Kings 22:53.
+
+### TGLULB
+
+Stray signs (`*`, `#`, `-`) were removed. 9 verses: 1 Chronicles 8:17, 1 Chronicles 8:19, 1 Chronicles 8:20, 1 Chronicles 8:22, 1 Chronicles 8:23, 1 Chronicles 8:24, 1 Chronicles 8:26, 2 Chronicles 3:16, Daniel 4:28.
+
+### CEBUANO
+
+1 verses have the English number; the edition's own is in `source_reference`. The words are unchanged.
+
+### HILIGAYNON
+
+1 verses have the English number; the edition's own is in `source_reference`. The words are unchanged.
+
+### ILOCANO
+
+Stray signs (`*`, `#`, `-`) were removed. 13 verses: Numbers 14:36, Numbers 16:39, 1 Chronicles 4:17, 1 Chronicles 8:17, 1 Chronicles 8:19, 1 Chronicles 8:20, 1 Chronicles 8:22, 1 Chronicles 8:23, 1 Chronicles 8:24, 1 Chronicles 8:26, 2 Chronicles 3:16, Psalms 68:12, Daniel 4:28.
+
+### BSAHT
+
+Stray signs (`*`, `#`, `-`) were removed. 1 verse: Psalms 31:17.
+
+### KOSRAEAN
+
+1 verses have the English number; the edition's own is in `source_reference`. The words are unchanged.
+
+### Left as they are in the source
+
+Some words are missing at the start of VBL Judges 17:2 and Ezekiel 43:14. In TGLULB Numbers 1:41 the source had lost “41” from “41, 500”; it was put back.
